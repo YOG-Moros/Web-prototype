@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-03",
+  "checks": [
+    {
+      "check": "手机端由真实 DOM 控件构成，无整页截图和透明热区",
+      "result": "通过"
+    },
+    {
+      "check": "底部“我的”和个人中心“我的收藏”实测中心点击命中",
+      "result": "通过"
+    },
+    {
+      "check": "分类筛选→图书目录→正文翻页、字号、书签与目录面板",
+      "result": "通过"
+    },
+    {
+      "check": "浮动反馈按钮命中、必填校验及反馈保存",
+      "result": "通过"
+    },
+    {
+      "check": "资讯详情收藏状态与收藏列表同步",
+      "result": "通过"
+    },
+    {
+      "check": "视频原位播放/暂停、完成学习和目录/简介切换",
+      "result": "通过"
+    },
+    {
+      "check": "音频唱片播放状态和章节切换",
+      "result": "通过"
+    },
+    {
+      "check": "专家列表、履历、原位输入提问、校验、提交与回复记录",
+      "result": "通过"
+    },
+    {
+      "check": "正式考核的关联专题学习资格拦截",
+      "result": "通过"
+    },
+    {
+      "check": "普通用户权限、手机号码/验证码校验与待审核认证申请",
+      "result": "通过"
+    },
+    {
+      "check": "游客拦截和本地验证码登录",
+      "result": "通过"
+    },
+    {
+      "check": "导入学员手机号匹配后绑定成功",
+      "result": "通过"
+    },
+    {
+      "check": "练习单选、多选、填空的真实控件、必答校验与反馈",
+      "result": "通过"
+    },
+    {
+      "check": "9题正式考核：未答警告、答题卡、确认交卷、判分和刷新保留",
+      "result": "通过"
+    },
+    {
+      "check": "已交卷列表仅提供查看成绩，不重复创建答卷",
+      "result": "通过"
+    },
+    {
+      "check": "2分钟截止自动交卷（隔离浏览器时钟加速验证）",
+      "result": "通过"
+    },
+    {
+      "check": "选做问卷校验、提交和不可重复参与",
+      "result": "通过"
+    },
+    {
+      "check": "选做投票的选择、提交和完成态",
+      "result": "通过"
+    },
+    {
+      "check": "资源搜索结果与搜索空态",
+      "result": "通过"
+    },
+    {
+      "check": "收藏、浏览、问答的空态",
+      "result": "通过"
+    },
+    {
+      "check": "360/375/390/430屏宽：关键页面可见控件中心无错位或遮挡，页面无横向溢出",
+      "result": "通过"
+    }
+  ],
+  "errors": [],
+  "hitReports": [
+    {
+      "id": "09",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "01",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "10",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 21
+    },
+    {
+      "id": "23",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 10
+    },
+    {
+      "id": "27",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 28
+    },
+    {
+      "id": "29",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "45",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "48",
+      "width": 360,
+      "docWidth": 360,
+      "misses": [],
+      "buttons": 7
+    },
+    {
+      "id": "09",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "01",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "10",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 21
+    },
+    {
+      "id": "23",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 10
+    },
+    {
+      "id": "27",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 28
+    },
+    {
+      "id": "29",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "45",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "48",
+      "width": 375,
+      "docWidth": 375,
+      "misses": [],
+      "buttons": 7
+    },
+    {
+      "id": "09",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "01",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "10",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 21
+    },
+    {
+      "id": "23",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 10
+    },
+    {
+      "id": "27",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 28
+    },
+    {
+      "id": "29",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "45",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "48",
+      "width": 390,
+      "docWidth": 390,
+      "misses": [],
+      "buttons": 7
+    },
+    {
+      "id": "09",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "01",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 16
+    },
+    {
+      "id": "10",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 21
+    },
+    {
+      "id": "23",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 10
+    },
+    {
+      "id": "27",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 28
+    },
+    {
+      "id": "29",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "45",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 6
+    },
+    {
+      "id": "48",
+      "width": 430,
+      "docWidth": 430,
+      "misses": [],
+      "buttons": 7
+    }
+  ],
+  "layoutPages": 48,
+  "offline": {
+    "fileOpen": true,
+    "externalRequests": [],
+    "pageDirectory": 48,
+    "multipleAndBlankCatalogNavigation": true
+  },
+  "htmlSha256": "4eef2b26095beed9b7141e08fc3e6f9818308bd2455e4773c3e6e64904a5b16d",
+  "visualReview": "48页已逐页查看渲染接触表，关键页面与交互状态放大检查"
+}

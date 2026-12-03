@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-03",
+  "browser": "Microsoft Edge (isolated Playwright)",
+  "htmlUnchangedExceptLineEndings": true,
+  "offlineDirectoryEntries": 48,
+  "pageChecks": [
+    {
+      "id": "01",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "02",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "03",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "04",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "05",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "06",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "07",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "08",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "09",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "10",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "11",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "12",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "13",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "14",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "15",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "16",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "17",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "18",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "19",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "20",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "21",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "22",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "23",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "24",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "25",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "26",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "27",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "28",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "29",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "30",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "31",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "32",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "33",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "34",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "35",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "36",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "37",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "38",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "39",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "40",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "41",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "42",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "43",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "44",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "45",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "46",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "47",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "48",
+      "loaded": true,
+      "missingImages": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "externalRequests": [],
+  "javascriptErrors": [],
+  "catalogQuestionTypes": true,
+  "fileEntryHashPreserved": true,
+  "httpEntry": true,
+  "privateGitDirectoryDenied": true,
+  "buildCheck": true
+}
